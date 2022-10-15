@@ -1,0 +1,3 @@
+Welcome to the create-project wiki!
+
+hey i was having very bad days creating a react project from the beginning every time was trying to set up a project it took me 2 hours or more to just set up a project . so i decided to make an automated solution. and i started to learn bash script . i have learned how to make npx command tool i have learned many thing throughout the project . so its finally here. and i am proud of it.
